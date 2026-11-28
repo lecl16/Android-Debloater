@@ -18,7 +18,6 @@ Works for the main user only (`pm uninstall --user 0`) and no root is needed to 
 ./debloat.sh -n -f packages.txt            # preview
 ./debloat.sh -f packages.txt               # uninstall from a file
 ./debloat.sh com.example.one com.example.two
-ADB=/path/to/adb ./debloat.sh -f packages.txt
 ```
 
 `packages.txt` takes one package per line. `#` starts a comment.
